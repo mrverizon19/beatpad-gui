@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>BeatPad Studio Updates</title>
+    <link>https://github.com/mrverizon19/beatpad-gui</link>
+    <description>BeatPad Studio for macOS</description>
+    <item>
+      <title>BeatPad Studio 1.1</title>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <pubDate>Fri, 11 Dec 2026 04:42:15 +0000</pubDate>
+      <enclosure url="https://github.com/mrverizon19/beatpad-gui/releases/download/v1.1/BeatPad-Studio-v1.1.zip" sparkle:edSignature="Z9x0UxNnjC7AaAuor3TnK9B6dEYkoLwoe5HQmP0ubpWpd5BCt5KuhNu+N+zKhMcD8ZFKrIejo6fNKFWKVX4vCQ==" length="5129151" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
